@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.brokenkeyboard.leatheroverhaul.mixin",
+  "refmap": "${mod_id}.refmap.json",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ItemStackFabricMixin"
+  ],
+  "client": [
+    "GuiGraphicsMixin",
+    "HumanoidArmorLayerFabricMixin"
+  ],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
+  

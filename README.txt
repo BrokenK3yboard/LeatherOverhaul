@@ -1,1 +1,0 @@
-This mod is a "vanilla friendly" attempt at fixing issues with leather as an in-game resource as well as giving the armor unique mechanics to incentivize its usage.

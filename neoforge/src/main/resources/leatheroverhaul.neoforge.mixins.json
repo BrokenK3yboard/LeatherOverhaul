@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.brokenkeyboard.leatheroverhaul.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ItemStackNFMixin"
+  ],
+  "client": [
+    "HumanoidArmorLayerNFMixin"
+  ],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
